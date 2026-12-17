@@ -1,4 +1,4 @@
-# SiSa Solutions
+![SiSa Solutions](https://raw.githubusercontent.com/SiSaSolutions/.github/main/profile/assets/banner.svg)
 
 I'm Eddie, a senior software engineer with more than 11 years in telecommunications. I run SiSa, an independent practice where I design and build websites for local businesses and independent professionals.
 
