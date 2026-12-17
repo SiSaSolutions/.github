@@ -24,4 +24,4 @@ In telecommunications, I build backend services and REST APIs, automate processe
 | Infrastructure and scripting | Linux, Docker, Azure, Bash, PowerShell |
 | Testing and automation | Playwright, Vitest, GitHub Actions |
 
-[Email me about a project](mailto:hello@sisasolutions.com)
+[Email me about a project](mailto:hello@sisa.dev)
